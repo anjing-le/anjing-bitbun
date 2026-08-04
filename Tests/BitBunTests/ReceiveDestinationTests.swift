@@ -111,15 +111,15 @@ final class PeerWireMessageTests: XCTestCase {
 }
 
 final class ClipboardImageTests: XCTestCase {
-    func testLegacyDiscoveryAndResourceIdentifiersRemainCompatible() {
+    func testBitBunDiscoveryAndResourceIdentifiersRemainStable() {
         let wireName = ResourceWireName(
             id: UUID(),
             kind: .file,
             displayName: "report.pdf"
         )
 
-        XCTAssertEqual(PeerService.serviceType, "anjing-link")
-        XCTAssertTrue(wireName.encoded.hasPrefix("anjing-resource-v1."))
+        XCTAssertEqual(PeerService.serviceType, "bitbun")
+        XCTAssertTrue(wireName.encoded.hasPrefix("bitbun-resource-v1."))
     }
 
     func testResourceWireNameRoundTripsUnicodeDisplayNameAndID() throws {

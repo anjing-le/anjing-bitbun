@@ -9,7 +9,8 @@
 <p align="center">
   <strong>Send files, text, and images directly between two Macs.</strong><br>
   <sub>Open BitBun on the same network, choose and approve the device, then drop files or press ⌘V to send clipboard content.</sub><br><br>
-  <sub>macOS 14+ Alpha · Local network · No cloud · No account · Windows planned</sub>
+  <sub>macOS 14+ Alpha · Local network · No cloud · No account · Windows planned</sub><br><br>
+  <a href="https://github.com/anjing-le/anjing-bitbun/releases"><strong>Download for macOS</strong></a>
 </p>
 
 <details>

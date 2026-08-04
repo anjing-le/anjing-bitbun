@@ -77,8 +77,8 @@ struct ResourceWireName: Equatable {
         case clipboardImage = "i"
     }
 
-    // Stable compatibility identifier; do not rename with product branding.
-    static let prefix = "anjing-resource-v1."
+    // Versioned wire identifier shared by compatible BitBun peers.
+    static let prefix = "bitbun-resource-v1."
     private static let maximumWireBytes = 2_048
     private static let maximumDisplayNameBytes = 1_024
 
@@ -140,8 +140,8 @@ final class IncomingInvitation: Identifiable {
 }
 
 final class PeerService: NSObject, ObservableObject {
-    // Stable Bonjour compatibility identifier shared with earlier alpha builds.
-    static let serviceType = "anjing-link"
+    // Wire-level Bonjour identifier shared by BitBun macOS peers.
+    static let serviceType = "bitbun"
     private static let invitationTimeout: TimeInterval = 30
     private static let connectionTimeout: TimeInterval = 32
     private static let disconnectTimeout: TimeInterval = 2
