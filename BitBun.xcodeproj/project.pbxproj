@@ -8,11 +8,17 @@
 
 /* Begin PBXBuildFile section */
 		073213409550F0CDE00CDBD2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14CBF7BBBE38947478C29CDE /* ContentView.swift */; };
+		07A706CEDBC6BFA054D05753 /* AppRelease.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4DBED56ED6669151A0035A0 /* AppRelease.swift */; };
+		19484BCF7B250A1FE3B32203 /* GitHubReleaseClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DC01AC192537FAFBB1B8F50 /* GitHubReleaseClient.swift */; };
 		28686020191ABD7A36364158 /* TransferItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DC52D6FA2F4161BC09AF511 /* TransferItem.swift */; };
 		38A8A8D85BD6E326B861838E /* TransferDrawer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B96FC264A4ACD3F5873469F4 /* TransferDrawer.swift */; };
 		4196687715FB3AD4AC8336F6 /* DropSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFB55FCA1122FE50D2B4D5EE /* DropSurface.swift */; };
+		439E241FFDC3290DA3DA4A9E /* UpdateModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AFC6DA115854CB5CD075EE3 /* UpdateModel.swift */; };
+		5B5B55EC0A70374C25FA50CB /* UpdateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92868E30EDDE4D73A3D0B6E2 /* UpdateTests.swift */; };
 		85E9D3D192A8C91714D44A3B /* BitBunApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0D3BBE1014E8BF444CE87F6 /* BitBunApp.swift */; };
 		9B36D651A75D10ED2E6AC8DD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CDECF1D7B5536F3EC599D6FC /* Assets.xcassets */; };
+		ACB1101645DA2A2CFE51A29E /* BoundedDownloadTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3ABBE81DE8899FD334D9DE3 /* BoundedDownloadTransport.swift */; };
+		BCB2D03941A882B82C7E0892 /* UpdateSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B80DA4821EEDFEAE79685D39 /* UpdateSheet.swift */; };
 		D28A57992B93D24BC4484F64 /* ReceiveDestinationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5DBA1749E18BB1D5F846155 /* ReceiveDestinationTests.swift */; };
 		D92B6336D2DAC34A44E8E4B4 /* ReceiveDestination.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A6A091256B8F0BF7806CE9A /* ReceiveDestination.swift */; };
 		F4FE904ADEC7642030EAC25D /* PeerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BABCEC6BCE7D9C3A123E9500 /* PeerService.swift */; };
@@ -31,10 +37,16 @@
 /* Begin PBXFileReference section */
 		11B71B52860E13E3FB5A1CFD /* BitBunTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BitBunTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		14CBF7BBBE38947478C29CDE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		1AFC6DA115854CB5CD075EE3 /* UpdateModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateModel.swift; sourceTree = "<group>"; };
 		2A6A091256B8F0BF7806CE9A /* ReceiveDestination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiveDestination.swift; sourceTree = "<group>"; };
 		770CE5EB0465BC809A930ADD /* BitBun.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BitBun.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7DC52D6FA2F4161BC09AF511 /* TransferItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferItem.swift; sourceTree = "<group>"; };
+		92868E30EDDE4D73A3D0B6E2 /* UpdateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateTests.swift; sourceTree = "<group>"; };
+		9DC01AC192537FAFBB1B8F50 /* GitHubReleaseClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHubReleaseClient.swift; sourceTree = "<group>"; };
+		A4DBED56ED6669151A0035A0 /* AppRelease.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRelease.swift; sourceTree = "<group>"; };
 		AFB55FCA1122FE50D2B4D5EE /* DropSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropSurface.swift; sourceTree = "<group>"; };
+		B3ABBE81DE8899FD334D9DE3 /* BoundedDownloadTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoundedDownloadTransport.swift; sourceTree = "<group>"; };
+		B80DA4821EEDFEAE79685D39 /* UpdateSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateSheet.swift; sourceTree = "<group>"; };
 		B96FC264A4ACD3F5873469F4 /* TransferDrawer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferDrawer.swift; sourceTree = "<group>"; };
 		BABCEC6BCE7D9C3A123E9500 /* PeerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeerService.swift; sourceTree = "<group>"; };
 		CDECF1D7B5536F3EC599D6FC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -74,6 +86,7 @@
 				14CBF7BBBE38947478C29CDE /* ContentView.swift */,
 				AFB55FCA1122FE50D2B4D5EE /* DropSurface.swift */,
 				B96FC264A4ACD3F5873469F4 /* TransferDrawer.swift */,
+				B80DA4821EEDFEAE79685D39 /* UpdateSheet.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -126,6 +139,7 @@
 				193397D014A70C4BE72B2BA4 /* Models */,
 				407DABA7CC88E826E08DAB40 /* Networking */,
 				3F5F2DA29146A8B87F697071 /* Storage */,
+				F13A4416D8BD1D91FFDA50EA /* Updating */,
 				33F15650C0EA761616AFF620 /* Views */,
 				CDECF1D7B5536F3EC599D6FC /* Assets.xcassets */,
 			);
@@ -136,8 +150,20 @@
 			isa = PBXGroup;
 			children = (
 				D5DBA1749E18BB1D5F846155 /* ReceiveDestinationTests.swift */,
+				92868E30EDDE4D73A3D0B6E2 /* UpdateTests.swift */,
 			);
 			path = BitBunTests;
+			sourceTree = "<group>";
+		};
+		F13A4416D8BD1D91FFDA50EA /* Updating */ = {
+			isa = PBXGroup;
+			children = (
+				A4DBED56ED6669151A0035A0 /* AppRelease.swift */,
+				B3ABBE81DE8899FD334D9DE3 /* BoundedDownloadTransport.swift */,
+				9DC01AC192537FAFBB1B8F50 /* GitHubReleaseClient.swift */,
+				1AFC6DA115854CB5CD075EE3 /* UpdateModel.swift */,
+			);
+			path = Updating;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -232,13 +258,18 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				07A706CEDBC6BFA054D05753 /* AppRelease.swift in Sources */,
 				85E9D3D192A8C91714D44A3B /* BitBunApp.swift in Sources */,
+				ACB1101645DA2A2CFE51A29E /* BoundedDownloadTransport.swift in Sources */,
 				073213409550F0CDE00CDBD2 /* ContentView.swift in Sources */,
 				4196687715FB3AD4AC8336F6 /* DropSurface.swift in Sources */,
+				19484BCF7B250A1FE3B32203 /* GitHubReleaseClient.swift in Sources */,
 				F4FE904ADEC7642030EAC25D /* PeerService.swift in Sources */,
 				D92B6336D2DAC34A44E8E4B4 /* ReceiveDestination.swift in Sources */,
 				38A8A8D85BD6E326B861838E /* TransferDrawer.swift in Sources */,
 				28686020191ABD7A36364158 /* TransferItem.swift in Sources */,
+				439E241FFDC3290DA3DA4A9E /* UpdateModel.swift in Sources */,
+				BCB2D03941A882B82C7E0892 /* UpdateSheet.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -247,6 +278,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				D28A57992B93D24BC4484F64 /* ReceiveDestinationTests.swift in Sources */,
+				5B5B55EC0A70374C25FA50CB /* UpdateTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -264,7 +296,6 @@
 		0BFE9ABFEEBFE09CE822BC07 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CURRENT_PROJECT_VERSION = 1;
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
@@ -296,6 +327,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -308,7 +340,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 0.0.1;
+				MARKETING_VERSION = 0.0.2;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -323,7 +355,6 @@
 		2CF8A2C920C4D90B32F902EB /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CURRENT_PROJECT_VERSION = 1;
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
@@ -355,6 +386,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -373,7 +405,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 0.0.1;
+				MARKETING_VERSION = 0.0.2;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;

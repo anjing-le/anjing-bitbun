@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-version="${1:-0.0.1}"
+version="${1:-0.0.2}"
 if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+([.-][0-9A-Za-z]+)*$ ]]; then
   echo "Invalid version: $version" >&2
   exit 1
