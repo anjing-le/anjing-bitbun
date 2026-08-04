@@ -38,7 +38,7 @@ Platform frameworks never become wire-protocol concepts.
 
 The macOS alpha currently uses Apple MultipeerConnectivity and therefore supports Mac-to-Mac communication only. The cross-platform transport will use DNS-SD for discovery and TLS over TCP for authenticated connections. DNS-SD discovers a device; it never proves identity.
 
-The internal identifiers `anjing-link` and `anjing-resource-v1.` intentionally remain stable so BitBun can communicate with earlier alpha builds. They are protocol IDs, not product branding.
+The macOS v0.0.1 protocol uses `bitbun` for nearby discovery and `bitbun-resource-v1.` for resource envelopes. These wire identifiers remain stable across compatible BitBun releases.
 
 The protocol will start with a small versioned vocabulary:
 

@@ -9,7 +9,8 @@
 <p align="center">
   <strong>两台 Mac 之间，直接传文件、文字和图片。</strong><br>
   <sub>在同一网络打开 BitBun，选择并确认设备；拖入文件，或按 ⌘V 发送剪贴板内容。</sub><br><br>
-  <sub>macOS 14+ Alpha · 本地网络 · 无云端 · 无账户 · Windows 规划中</sub>
+  <sub>macOS 14+ Alpha · 本地网络 · 无云端 · 无账户 · Windows 规划中</sub><br><br>
+  <a href="https://github.com/anjing-le/anjing-bitbun/releases"><strong>下载 macOS</strong></a>
 </p>
 
 <details>
